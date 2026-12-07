@@ -43,3 +43,4 @@ services:
 
 # 3. 笔记同步方案
 
+![image-20261207190350549](notediscovery/image-20261207190350549.png)
